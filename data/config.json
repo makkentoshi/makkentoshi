@@ -1,0 +1,136 @@
+{
+  "login": "makkentoshi",
+  "repo": "makkentoshi/makkentoshi",
+  "branch": "main",
+  "name": "Mark Tsarenko",
+  "role": "CTO at CLICKI · Astana, Kazakhstan",
+  "motto": "I build AI products and ship them.",
+  "wins": [
+    {
+      "id": "build-day",
+      "badge": "1st",
+      "title": "Absolute Winner · Claude Code Build Day Astana",
+      "text": "LedgerProof, built solo in one day · 2026",
+      "url": "https://github.com/makkentoshi/ledgerproof"
+    },
+    {
+      "id": "nasa",
+      "badge": "2nd",
+      "title": "2nd place · NASA Space Apps Challenge",
+      "text": "Second place with our team’s project",
+      "url": "https://github.com/makkentoshi/nasa-space-app"
+    },
+    {
+      "id": "garage",
+      "badge": "Top 15",
+      "title": "Demo Day · Astana Hub Garage",
+      "text": "CLICKI made the final 15 out of 200+ startups",
+      "url": "https://clicki-platform.com"
+    }
+  ],
+  "now": [
+    {
+      "id": "clicki",
+      "title": "CLICKI",
+      "tag": "co-building as CTO",
+      "lines": [
+        "A UGC platform connecting brands and creators.",
+        "Brands pay for verified views."
+      ],
+      "status": "Now in the QuickStart accelerator by NURIS",
+      "url": "https://clicki-platform.com",
+      "accent": "blue",
+      "linkText": "clicki-platform.com"
+    },
+    {
+      "id": "jetu",
+      "title": "JETU",
+      "tag": "CEO & CTO",
+      "accent": "gold",
+      "lines": [
+        "ENT prep for school students in Kazakhstan and parents.",
+        "Diagnostics → study plan → practice → AI tutor Jeka."
+      ],
+      "status": "Live · RU and KZ",
+      "url": "https://jetu.studio",
+      "linkText": "jetu.studio"
+    },
+    {
+      "id": "grindz",
+      "title": "THE GRINDZ",
+      "tag": "building the community",
+      "accent": "green",
+      "lines": [
+        "🌟 Платформа возможностей для молодежи,",
+        "строим самое активное коммьюнити в Казахстане."
+      ],
+      "status": "300+ people · team of ~40",
+      "url": "https://t.me/thegrindz",
+      "linkText": "@thegrindz"
+    }
+  ],
+  "work": [
+    {
+      "repo": "ledgerproof",
+      "lang": "Python",
+      "text": "Local AI agent that closes the month and proves every line"
+    },
+    {
+      "repo": "google-maps-platform",
+      "lang": "TypeScript",
+      "text": "Mobile app for the Google Maps Platform Hackathon"
+    },
+    {
+      "repo": "nasa-space-app",
+      "lang": "TypeScript",
+      "text": "Our NASA Space Apps Challenge project"
+    },
+    {
+      "repo": "edit-io",
+      "lang": "TypeScript",
+      "text": "Figma-style editor: Next.js, Fabric.js, Liveblocks"
+    },
+    {
+      "repo": "voice-langify",
+      "lang": "TypeScript",
+      "text": "Telegram Mini App for IELTS Speaking and Spanish"
+    },
+    {
+      "repo": "flutter-music-ai",
+      "lang": "Dart",
+      "text": "AI helper that builds Spotify playlists to your taste"
+    }
+  ],
+  "stack": [
+    "TypeScript",
+    "Python",
+    "React",
+    "Next.js",
+    "Node.js",
+    "Flutter",
+    "Tailwind CSS",
+    "Firebase",
+    "MongoDB",
+    "Telegram Bots",
+    "Claude API",
+    "MCP"
+  ],
+  "links": [
+    {
+      "label": "clicki-platform.com",
+      "url": "https://clicki-platform.com"
+    },
+    {
+      "label": "jetu.studio",
+      "url": "https://jetu.studio"
+    },
+    {
+      "label": "@thegrindz",
+      "url": "https://t.me/thegrindz"
+    },
+    {
+      "label": "LedgerProof demo",
+      "url": "https://youtu.be/K7Tbc0ynOAI"
+    }
+  ]
+}
